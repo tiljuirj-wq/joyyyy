@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dutt</title>
+    <!-- Mengambil font yang cantik dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-color: #000000;
+            /* Warna pink pastel lembut */
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 500px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            /* Animasi muncul perlahan */
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: #000000;
+            margin-bottom: 20px;
+        }
+
+        /* Foto Utama Besar */
+        .main-photo {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            /* Agar foto tidak gepeng */
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Kata-kata Mutiara */
+        .message {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .highlight {
+            color: #312a2a;
+            font-weight: bold;
+        }
+
+        /* Galeri Foto Kecil */
+        .gallery {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .small-photo {
+            width: 32%;
+            /* 3 foto sejajar */
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .small-photo:hover {
+            transform: scale(1.1);
+            /* Efek membesar saat disentuh/klik */
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+
+        /* Animasi Fade In */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 400px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .main-photo {
+                height: 250px;
+            }
+
+            .small-photo {
+                height: 80px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>hai jejeeee❤️</h1>
+
+        <!-- 1. GANTI LINK FOTO UTAMA DI SINI -->
+        <img src="joyyy.jpeg" alt="Foto Kita" class="main-photo">
+
+        <div class="message">
+            <p>
+                "hai aku cuma mau bilang semangatt ndutt buat hari ini yang kamu jalanin, jaga kesehatan yah cantik
+                banyak" minum airr putihhh kaya yang kamu bilang hihi aku ga akan pernah lupa doain kamuu. aku juga
+                bersukurrr x ketemuuu kamuu hihi makasih yahh cantikk... aku mau kamu baca ayat ini waktu kamu bangun
+                <span class="highlight">1 Tesalonika 5:18</span>.." apapun yang kamu kerjakan atauu jalaninn saat ini
+                tetepp bersyukurr yahhhh... TUHAN YESUS BERKATII
+            </p>
+            <br>
+            <p>Semangat yahh cantikk buat kegiatan hari ini tetep bersukur sama Tuhan yesus.</p>
+        </div>
+
+        <div class="gallery">
+            <!-- 2. GANTI 3 LINK FOTO KECIL DI SINI -->
+            <img src="joyy.jpeg" alt="Kenangan 1" class="small-photo">
+            <img src="joy.jpeg" alt="Kenangan 2" class="small-photo">
+            <img src="tom.jpeg" alt="Kenangan 3" class="small-photo">
+        </div>
+
+        <footer>
+            &copy; Dari tommmm
+        </footer>
+    </div>
+
+</body>
+
+</html>
